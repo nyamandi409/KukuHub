@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">KukuHub</string>
+    <string name="cloudinary_cloud_name">ds0bd3ny3</string>
+    <string name="cloudinary_upload_preset">kukuhub_uploads</string>
+</resources>

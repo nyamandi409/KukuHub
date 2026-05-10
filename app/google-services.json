@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "224957823982",
+    "project_id": "kukuhub-ce667",
+    "storage_bucket": "kukuhub-ce667.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:224957823982:android:4211ac182924e43e5b2cff",
+        "android_client_info": {
+          "package_name": "com.nyamandi.kukuhub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA63LYxyj5UUJgNhJ4aO8C9Wb3mPnqS_LY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
